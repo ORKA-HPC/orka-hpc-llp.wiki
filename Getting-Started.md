@@ -50,13 +50,13 @@ make
 ### Installing PCIe Drivers
 Host-FPGA communication via PCIe requires the installation of device drivers that run as kernel modules.
 
-# For Xilinx FPGAs please run
+For Xilinx FPGAs please run
 ```Shell
 make xdma
 sudo make install-xdma
 ```
 
-# For Intel FPGAs please run
+For Intel FPGAs please run
 ```Shell
 make intel
 sudo make install-intel
@@ -69,5 +69,6 @@ ORKA-HPC LLP consists of multiple parts:
 - Generating IP from C/C++ source code: [IP Generation](IP-Generation)
 - Generating bitstreams including previously built IP: [Bitstream Generation](Bitstream-Generation)
 - C-API for host-FPGA communication: [ORKA-HPC Generic Driver](Generic-Driver)
+
 While all parts may be used independently, they are primarily intended to be used together. Please refer to the [ORKA-HPC LLP Examples](Examples) for detailed information.
 
