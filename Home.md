@@ -1,29 +1,19 @@
-ORKA-HPC LLP Generator
-======================
+ORKA-HPC LLP
+============
 
-A C/C++/TCL based library
+ORKA-HPC LLP (Low Level Platform) is a C/C++/TCL based library for running C/C++ Kernels on FPGAs.
 
+### Key features:
+- Generating IP from C/C++ Source Code
+- Generating Bitstreams for Xilinx and Intel FPGAs
+- Host-FPGA Communication via USB/Ethernet/PCIe
 
-Source Code Organization
----------
+[Getting Started](Getting-Started)
 
-### Hardware
+License information
+-------------------
 
-Tools to generate infrastructures and incorporate user-defined IPs
-
-Located in `hw/`
-
-### Software
-
-GenericDriver and API for communication between Host and FPGA
-
-Located in `sw/`
-
-### Examples
-
-Complete workflow from C++ source code to running the application on HW 
-
-Located in `example/`
+ORKA-HPC LLP is licensed under the Apache 2.0 License.
 
 ### Third-party Software
 
@@ -40,15 +30,3 @@ For convenience we also include PCIe Drivers:
 - [Xilinx XDMA Driver](https://github.com/Xilinx/dma_ip_drivers/tree/master/XDMA/linux-kernel)
   Published under BSD, we include a [bugfix](https://github.com/HellmannM/dma_ip_drivers/tree/centos8fix) for CentOS8
 
-How to get it
--------------
-
-- git clone git@github.com:ORKA-HPC/orka-hpc-llp.git
-- cd orka-hpc-llp
-- git submodule update --init --recursive
-
-
-License
--------
-
-ORKA-HPC LLP Generator is licensed under the Apache 2.0 License.
