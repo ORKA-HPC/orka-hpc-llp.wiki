@@ -67,6 +67,7 @@ Using ORKA-HPC LLP
 
 ORKA-HPC LLP consists of multiple parts:
 - Generating IP from C/C++ source code: [IP Generation](IP-Generation)
+- Creating a hardware description: [HW Configurator](HW-Configurator)
 - Generating bitstreams including previously built IP: [Bitstream Generation](Bitstream-Generation)
 - C-API for host-FPGA communication: [ORKA-HPC Generic Driver](Generic-Driver)
 
