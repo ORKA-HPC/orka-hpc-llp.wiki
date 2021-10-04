@@ -40,7 +40,6 @@ For example top-level functions please have a look at our examples:
 - `[orka-hpc-root-dir]/example/exampleip` for Xilinx
 
 
----------------------------
 ## How to use `build_ip.sh`
 
 Before you run the tool please make sure that the HLS compiler is in your PATH and that a

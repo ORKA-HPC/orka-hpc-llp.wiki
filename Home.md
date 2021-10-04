@@ -8,7 +8,8 @@ ORKA-HPC LLP (Low Level Platform) is a C/C++/TCL based library for running C/C++
 - Generating Bitstreams for Xilinx and Intel FPGAs
 - C-API for Host-FPGA Communication via USB/Ethernet/PCIe
 
-[Getting Started](Getting-Started)
+### [Getting Started](Getting-Started)
+
 
 License information
 -------------------

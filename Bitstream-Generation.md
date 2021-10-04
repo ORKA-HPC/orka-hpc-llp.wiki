@@ -11,7 +11,7 @@ We currently support the following FPGA boards:
 - Xilinx:
     - [Xilinx VCU118 Development Board (Xilinx UltraScale+ FPGA)](https://www.xilinx.com/products/boards-and-kits/vcu118.html)
     - ~~[Xilinx VC709 Development Board (Xilinx Virtex-7 FPGA)](https://www.xilinx.com/products/boards-and-kits/dk-v7-vc709-g.html)~~
-    (TODO: restore vc709 support)
+      (TODO: restore vc709 support)
     - [Digilent Arty A7-35 (Xilinx Artix-7 FPGA)](https://digilent.com/reference/programmable-logic/arty-a7/start)
     - [Digilent Arty A7-100 (Xilinx Artix-7 FPGA)](https://digilent.com/reference/programmable-logic/arty-a7/start)
 - Intel:
@@ -37,7 +37,7 @@ versions 2018.2 through 2020.2. For Intel FPGAs we reccomend using Quartus versi
 
 The Bitstream Generator reads the HW configuration from JSON files. You may reuse previously
 generated files or configure a new design with the [ORKA-HPC HW Configurator](HW-Configurator).
-Then simply run the bash script and pass the path to the configuration files as the first argument.
+Then simply run the bash script and pass the path to the configuration files as the first argument:
 
 `[orka llp root dir]/hw/generate_bitstream.sh [path to config files]`
 
