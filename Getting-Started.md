@@ -59,7 +59,7 @@ make
 ```
 
 Please note that Host-FPGA communication via PCIe requires the
-[installation of PCIe drivers](Generic-Driver###Installing PCIe Drivers).
+[installation of PCIe drivers](Generic-Driver#installing-pcie-drivers).
 
 
 Using ORKA-HPC LLP
